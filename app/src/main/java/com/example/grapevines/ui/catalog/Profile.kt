@@ -25,11 +25,11 @@ internal fun Profile(local: Boolean, change: (Boolean) -> Unit, restart: () -> U
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 16.dp)) {
         Row(Modifier.fillMaxWidth().padding(top = 14.dp), verticalAlignment = Alignment.CenterVertically) {
             Box(Modifier.size(76.dp).background(colors.surfaceVariant, CircleShape), Alignment.Center) {
-                Text("АК", style = type.titleLarge)
+                Text("КП", style = type.titleLarge)
             }
             Column(Modifier.weight(1f).padding(start = 20.dp)) {
-                Text("Анна Ким", style = type.titleLarge)
-                Text("@anna.kim", Modifier.padding(top = 6.dp), colors.onSurfaceVariant, style = type.bodyMedium)
+                Text("Константин Пархомцев", style = type.titleLarge)
+                Text("@konstantin.p", Modifier.padding(top = 6.dp), colors.onSurfaceVariant, style = type.bodyMedium)
             }
             IconButton({}) {
                 Icon(painterResource(R.drawable.gv_settings), stringResource(R.string.settings), Modifier.size(24.dp))
