@@ -1,0 +1,13 @@
+<resources>
+    <string name="online_mode">SampleAPIs</string>
+    <string name="local_mode">Локальная подборка</string>
+    <string name="refresh_wines">Обновить</string>
+    <string name="retry_wines">Повторить</string>
+    <string name="empty_wines">В этой категории пока нет вин.</string>
+    <string name="wine_error">Не удалось загрузить данные. Проверьте подключение и повторите запрос.</string>
+    <string name="wine_source">Источник: SampleAPIs Wines</string>
+    <string name="wine_winery">Винодельня</string>
+    <string name="wine_rating">★ %1$s из 5</string>
+    <string name="wine_no_rating">Нет оценки</string>
+    <string name="wine_reviews">Количество оценок: %1$s</string>
+</resources>

@@ -1,0 +1,12 @@
+<resources>
+    <string name="photo_attach">Добавить фото</string>
+    <string name="photo_count">Фото %1$d из %2$d</string>
+    <string name="photo_delete">Удалить фото</string>
+    <string name="photo_confirm">Удалить это фото из карточки вина? Оригинал останется в галерее.</string>
+    <string name="photo_cancel">Отмена</string>
+    <string name="photo_delete_error">Не удалось удалить фото.</string>
+    <string name="photo_unavailable">Фото недоступно</string>
+    <string name="photo_attached">Прикреплённая фотография вина</string>
+    <string name="photo_saving">Сохранение фото…</string>
+    <string name="photo_error">Некоторые фото не удалось сохранить. Попробуйте снова.</string>
+</resources>

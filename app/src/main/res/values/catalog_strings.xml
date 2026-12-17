@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="catalog_title">Каталог вин</string>
+    <string name="catalog_intro">Краткие обзоры вин: стиль, вкусовые ноты и ориентир по цене за бутылку. Цены приведены для примера.</string>
+    <string name="catalog_back">Назад к каталогу</string>
+    <string name="catalog_tab_red">Красные</string>
+    <string name="catalog_tab_white">Белые</string>
+    <string name="catalog_tab_orange">Оранжевые</string>
+    <string name="catalog_tab_rose">Розовые</string>
+    <string name="catalog_tab_champagne">Игристые</string>
+    <string name="catalog_tab_fruit">Фруктовые</string>
+    <string name="wine_details_title">О вине</string>
+    <string name="wine_not_found">Вино не найдено в каталоге</string>
+    <string name="wine_reference_price">Ориентир: %1$s ₽</string>
+    <string name="wine_region">Регион</string>
+    <string name="wine_grapes">Сорт винограда</string>
+    <string name="wine_fruit_ingredients">Фрукты и ягоды</string>
+    <string name="wine_tasting_note">Дегустационная заметка</string>
+    <string name="wine_pairing">С чем сочетать</string>
+    <string name="wine_photo_credit">Иллюстрация: %1$s</string>
+    <string name="wine_photo_credit_resized">Иллюстрация: %1$s (размер уменьшен)</string>
+    <string name="wine_photo_source">Фото на Wikimedia Commons</string>
+    <string name="wine_photo_license">Лицензия %1$s</string>
+</resources>

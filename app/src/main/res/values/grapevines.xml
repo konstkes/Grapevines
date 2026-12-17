@@ -1,0 +1,38 @@
+<resources>
+    <string name="feed">Лента</string>
+    <string name="catalog">Каталог</string>
+    <string name="saved">Избранное</string>
+    <string name="profile">Профиль</string>
+    <string name="in_development">в разработке</string>
+    <string name="profile_location">Сомелье · Санкт-Петербург</string>
+    <string name="profile_bio">Пишу о винах Пьемонта и Бургундии.</string>
+    <string name="notes">Заметок</string>
+    <string name="in_saved">В избранном</string>
+    <string name="ratings">Оценок</string>
+    <string name="settings">Настройки</string>
+    <string name="notifications">Уведомления</string>
+    <string name="notification_hint">Ответы на мои заметки</string>
+    <string name="sync">Синхронизация</string>
+    <string name="sync_hint">Обновлять каталог в фоне</string>
+    <string name="demo">Демонстрационная подборка</string>
+    <string name="demo_hint">Debug · выключено — онлайн-каталог</string>
+    <string name="restart">Перезагрузить приложение</string>
+    <string name="version">Версия %1$s</string>
+    <string name="all">Все</string>
+    <string name="search_hint">Вино, регион, винодельня</string>
+    <string name="score">Рейтинг</string>
+    <string name="description">Описание</string>
+    <string name="wine_color">Цвет</string>
+    <string name="sugar">Сахар</string>
+    <string name="variety">Сорт</string>
+    <string name="vintage">Год урожая</string>
+    <string name="city_country">Город и страна</string>
+    <string name="editor">От редакции</string>
+    <string name="reviews">Обзоры</string>
+    <plurals name="review_count">
+        <item quantity="one">%d оценка</item>
+        <item quantity="few">%d оценки</item>
+        <item quantity="many">%d оценок</item>
+        <item quantity="other">%d оценок</item>
+    </plurals>
+</resources>

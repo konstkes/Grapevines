@@ -1,0 +1,35 @@
+*.iml
+.gradle
+.kotlin/
+.cache/
+cache/
+__pycache__/
+/local.properties
+/.env
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+build/
+/app/debug/
+/app/release/
+*.apk
+*.apks
+*.aab
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# OpenCode
+.opencode/
+opencode.json
+opencode.jsonc
+AGENTS.md
+
+# Локальные материалы
+/figma/
+/reports/

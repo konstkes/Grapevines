@@ -1,0 +1,16 @@
+<resources>
+    <string name="favorite_add">В избранное</string>
+    <string name="favorite_remove">Убрать из избранного</string>
+    <string name="your_rating">Ваша оценка</string>
+    <string name="remove_rating">Снять оценку</string>
+    <string name="cancel_rating">Отмена</string>
+    <string name="empty_favorites">Нажмите на закладку в каталоге, чтобы добавить вино в избранное.</string>
+    <string name="filters">Фильтры</string>
+    <string name="more">Ещё</string>
+    <plurals name="favorites_count">
+        <item quantity="one">%d вино</item>
+        <item quantity="few">%d вина</item>
+        <item quantity="many">%d вин</item>
+        <item quantity="other">%d вин</item>
+    </plurals>
+</resources>
